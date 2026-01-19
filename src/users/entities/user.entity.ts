@@ -22,9 +22,8 @@ export class User {
   @Column()
   passwordHash: string;
 
-  @Column({ nullable: true })
-  refreshTokenHash: string;
-
+  @Column({type: 'varchar', nullable: true})
+  refreshTokenHash: string | null;
 
   @Column({ type: 'enum', enum: UserRole })
   role: UserRole;
