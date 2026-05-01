@@ -1,0 +1,769 @@
+﻿{
+    "summary":  {
+                    "generatedAt":  "2026-04-18T20:01:48.7182641+02:00",
+                    "baseUrl":  "http://localhost:3000/api/v1",
+                    "total":  84,
+                    "passed":  82,
+                    "failed":  2,
+                    "reportJson":  "d:\\ING STIC\\Projets\\api\\route-test-report-20260418-200125.json",
+                    "reportCsv":  "d:\\ING STIC\\Projets\\api\\route-test-report-20260418-200125.csv"
+                },
+    "results":  [
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/register",
+                        "expected":  "201|200",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "admin",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/register",
+                        "expected":  "201|200",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "merchant",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/register",
+                        "expected":  "201|200",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "client",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/login",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "admin",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/login",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "merchant",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/login",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "client",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/health",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/health/live",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/health/ready",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/refresh",
+                        "expected":  "200|201",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/forgot-password",
+                        "expected":  "200|201",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/reset-password",
+                        "expected":  "400|401|404",
+                        "actual":  400,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  "{\"statusCode\":400,\"timestamp\":\"2026-04-18T18:01:31.215Z\",\"path\":\"/api/v1/auth/reset-password\",\"method\":\"POST\",\"message\":\"Invalid or expired reset token\",\"error\":\"BadRequestException\",\"requestId\":\"d88e0ca4-a298-401e-9d11-152b1e95d553\"}"
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/verify-email",
+                        "expected":  "400|401|404",
+                        "actual":  400,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  "{\"statusCode\":400,\"timestamp\":\"2026-04-18T18:01:33.188Z\",\"path\":\"/api/v1/auth/verify-email\",\"method\":\"POST\",\"message\":\"Invalid or expired verification token\",\"error\":\"BadRequestException\",\"requestId\":\"0f536375-527b-4952-92ac-3521e5a7267e\"}"
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/users",
+                        "expected":  "201|200|400|409",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/users/profile",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/users/profile",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/users",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/shops",
+                        "expected":  "201|200",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shops",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shops/my-shops",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shops/15",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/shops/15",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/categories",
+                        "expected":  "201|200",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/categories",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/categories/root",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/categories/6",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/categories/6/children",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/categories/6",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/shop-categories",
+                        "expected":  "201|200",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shop-categories/shop/15",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shop-categories/admin/all",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shop-categories/4",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/shop-categories/4",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/products",
+                        "expected":  "201|200",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/products",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/products/shop/15",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/products/7",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/products/7",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/clients/profile",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/clients",
+                        "expected":  "201|200|400|409",
+                        "actual":  403,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "{\"statusCode\":403,\"timestamp\":\"2026-04-18T18:01:42.201Z\",\"path\":\"/api/v1/clients\",\"method\":\"POST\",\"message\":\"Client profile already exists for this user\",\"error\":\"ForbiddenException\",\"requestId\":\"351084db-00d4-40f7-8ca4-70a3401517c8\"}"
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/clients",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/clients/21",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/clients/21",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/addresses",
+                        "expected":  "201|200",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/addresses",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/addresses/2",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/addresses/2",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/orders",
+                        "expected":  "201|200|400",
+                        "actual":  201,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders/merchant",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders/admin/all",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders/admin/stats",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders/1",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/orders/1/status",
+                        "expected":  "200|400|403|404",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "{\"statusCode\":500,\"timestamp\":\"2026-04-18T18:01:47.253Z\",\"path\":\"/api/v1/orders/1/status\",\"method\":\"PATCH\",\"message\":\"Cannot read properties of undefined (reading \\u0027id\\u0027)\",\"error\":\"TypeError\",\"requestId\":\"358a7b2d-1364-4ec9-a8a3-083e9cc41e01\"}"
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/orders/1/cancel",
+                        "expected":  "200|400|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/order-items",
+                        "expected":  "201|200|400|404",
+                        "actual":  400,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  "{\"statusCode\":400,\"timestamp\":\"2026-04-18T18:01:47.469Z\",\"path\":\"/api/v1/order-items\",\"method\":\"POST\",\"message\":[\"price is not a valid decimal number.\"],\"error\":\"BadRequestException\",\"requestId\":\"4c5b4788-36b0-44ec-91d7-10a5a15d5dd6\"}"
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/order-items/order/1",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/order-items/admin/all",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/order-items/1",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/order-items/1",
+                        "expected":  "200|400|404",
+                        "actual":  400,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  "{\"statusCode\":400,\"timestamp\":\"2026-04-18T18:01:47.632Z\",\"path\":\"/api/v1/order-items/1\",\"method\":\"PATCH\",\"message\":[\"price is not a valid decimal number.\"],\"error\":\"BadRequestException\",\"requestId\":\"0bf030f2-c2a5-459e-84ce-b517e6eed0d2\"}"
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/payments",
+                        "expected":  "201|200|400|404",
+                        "actual":  400,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  "{\"statusCode\":400,\"timestamp\":\"2026-04-18T18:01:47.657Z\",\"path\":\"/api/v1/payments\",\"method\":\"POST\",\"message\":\"Cannot pay a cancelled order\",\"error\":\"BadRequestException\",\"requestId\":\"558905ea-f077-47e9-ae71-0a008c90632c\"}"
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/payments/order/1",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/payments/admin/all",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/payments/1",
+                        "expected":  "200|404",
+                        "actual":  404,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  "{\"statusCode\":404,\"timestamp\":\"2026-04-18T18:01:47.820Z\",\"path\":\"/api/v1/payments/1\",\"method\":\"GET\",\"message\":\"Payment not found\",\"error\":\"NotFoundException\",\"requestId\":\"281eca3e-e776-4038-82bb-ecfc11b306a7\"}"
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/payments/1",
+                        "expected":  "200|400|404",
+                        "actual":  404,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  "{\"statusCode\":404,\"timestamp\":\"2026-04-18T18:01:47.859Z\",\"path\":\"/api/v1/payments/1\",\"method\":\"PATCH\",\"message\":\"Payment not found\",\"error\":\"NotFoundException\",\"requestId\":\"cd384efb-5f8a-44c5-a759-628b9e73eef7\"}"
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/commissions",
+                        "expected":  "200|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/commissions/admin/all",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/commissions/admin/stats",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/commissions/1",
+                        "expected":  "200|404",
+                        "actual":  404,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  "{\"statusCode\":404,\"timestamp\":\"2026-04-18T18:01:48.057Z\",\"path\":\"/api/v1/commissions/1\",\"method\":\"GET\",\"message\":\"Commission not found\",\"error\":\"NotFoundException\",\"requestId\":\"a2bff992-c31b-4576-95c5-8872a4518835\"}"
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/test/public",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/test/client",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/test/merchant",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/test/admin",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/order-items/1",
+                        "expected":  "200|204|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/payments/1",
+                        "expected":  "200|204|404",
+                        "actual":  404,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  "{\"statusCode\":404,\"timestamp\":\"2026-04-18T18:01:48.228Z\",\"path\":\"/api/v1/payments/1\",\"method\":\"DELETE\",\"message\":\"Payment not found\",\"error\":\"NotFoundException\",\"requestId\":\"a7c3baf4-3bfd-4872-876e-c720da01761b\"}"
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/orders/1",
+                        "expected":  "204|200|404",
+                        "actual":  204,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/addresses/2",
+                        "expected":  "200|204|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/clients/21",
+                        "expected":  "200|204|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/shop-categories/4",
+                        "expected":  "200|204|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/products/7",
+                        "expected":  "200|204|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/categories/6",
+                        "expected":  "200|204|404",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/shops/15",
+                        "expected":  "200|204|404",
+                        "actual":  204,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/users/profile",
+                        "expected":  "200|204",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/logout",
+                        "expected":  "200|201|204",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    }
+                ]
+}
