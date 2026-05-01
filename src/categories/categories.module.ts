@@ -5,9 +5,9 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { Category } from './entities/category.entity';
 
 @Module({
-  imports: [
-      TypeOrmModule.forFeature([Category]),
-    ],  providers: [CategoriesService],
-  controllers: [CategoriesController]
+  imports: [TypeOrmModule.forFeature([Category])],
+  providers: [CategoriesService],
+  controllers: [CategoriesController],
+  exports: [CategoriesService],
 })
 export class CategoriesModule {}

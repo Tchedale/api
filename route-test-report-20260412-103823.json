@@ -1,0 +1,769 @@
+﻿{
+    "summary":  {
+                    "generatedAt":  "2026-04-12T10:38:25.4173428+02:00",
+                    "baseUrl":  "http://localhost:3000/api/v1",
+                    "total":  84,
+                    "passed":  4,
+                    "failed":  80,
+                    "reportJson":  "d:\\ING STIC\\Projets\\api\\route-test-report-20260412-103823.json",
+                    "reportCsv":  "d:\\ING STIC\\Projets\\api\\route-test-report-20260412-103823.csv"
+                },
+    "results":  [
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/register",
+                        "expected":  "201|200",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "admin",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:23.909Z\\\",\\\"path\\\":\\\"/api/v1/auth/register\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"la colonne User.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"9c7ccce3-3499-4d3c-be13-1a66ffc7a81e\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/register",
+                        "expected":  "201|200",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "merchant",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.217Z\\\",\\\"path\\\":\\\"/api/v1/auth/register\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"la colonne User.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"4d4d4c78-6985-4808-a9ff-0687938b72fd\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/register",
+                        "expected":  "201|200",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "client",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.236Z\\\",\\\"path\\\":\\\"/api/v1/auth/register\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"la colonne User.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"451bbe07-b4a9-4847-b692-ce863debc0b9\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/login",
+                        "expected":  "200",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "admin",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.250Z\\\",\\\"path\\\":\\\"/api/v1/auth/login\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"la colonne User.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"eb21a0a8-cfc7-4288-a90d-7ce22005d77a\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/login",
+                        "expected":  "200",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "merchant",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.288Z\\\",\\\"path\\\":\\\"/api/v1/auth/login\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"la colonne User.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"fb14b753-1b22-4886-824a-17ea15c40716\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/login",
+                        "expected":  "200",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "client",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.313Z\\\",\\\"path\\\":\\\"/api/v1/auth/login\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"la colonne User.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"429a808f-bb10-46fc-9b43-7b8bd82f106a\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/health",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/health/live",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/health/ready",
+                        "expected":  "200",
+                        "actual":  200,
+                        "pass":  true,
+                        "context":  "",
+                        "error":  ""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/refresh",
+                        "expected":  "200|201|400|401",
+                        "actual":  401,
+                        "pass":  true,
+                        "context":  "no refresh token from login",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.426Z\\\",\\\"path\\\":\\\"/api/v1/auth/refresh\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Invalid refresh token\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"cf8ad48c-afe7-44c4-aeca-297b9878ed77\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/logout",
+                        "expected":  "200|201|204",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.439Z\\\",\\\"path\\\":\\\"/api/v1/auth/logout\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"ea035ca5-ccc7-4c36-a29f-9ebd0bb81361\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/forgot-password",
+                        "expected":  "200|201",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.451Z\\\",\\\"path\\\":\\\"/api/v1/auth/forgot-password\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"la colonne User.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"59144a02-44fa-4ce6-8f50-b1c17ded37ee\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/reset-password",
+                        "expected":  "400|401|404",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.464Z\\\",\\\"path\\\":\\\"/api/v1/auth/reset-password\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"la colonne User.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"4d960e91-f6dc-4697-a083-cb39a102a95e\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/auth/verify-email",
+                        "expected":  "400|401|404",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.476Z\\\",\\\"path\\\":\\\"/api/v1/auth/verify-email\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"la colonne User.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"c6d48955-f213-4c9b-868f-edfc55ca378c\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/users",
+                        "expected":  "201|200|400|409",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.488Z\\\",\\\"path\\\":\\\"/api/v1/users\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"e3032a8c-ee4a-4a80-b99d-2a9d57e4576b\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/users/profile",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.496Z\\\",\\\"path\\\":\\\"/api/v1/users/profile\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"6ef5c25e-6418-47b7-a169-955ef9122d3b\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/users/profile",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.507Z\\\",\\\"path\\\":\\\"/api/v1/users/profile\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"41a7f15a-204a-48d8-bf50-842de41abd92\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/users",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.515Z\\\",\\\"path\\\":\\\"/api/v1/users\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"fff5e814-24c9-45b9-889a-0399b7689100\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/shops",
+                        "expected":  "201|200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.526Z\\\",\\\"path\\\":\\\"/api/v1/shops\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"86247844-33f7-41b4-aff5-1c0049add792\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shops",
+                        "expected":  "200",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.632Z\\\",\\\"path\\\":\\\"/api/v1/shops?page=1\\u0026limit=10\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"la colonne Shop__Shop_user.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"3f76fd35-5645-4ad3-bdac-19000df9bd25\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shops/my-shops",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.653Z\\\",\\\"path\\\":\\\"/api/v1/shops/my-shops\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"4475f65d-88ba-4df9-8fe8-6f53509e9527\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shops/1",
+                        "expected":  "200|404",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.669Z\\\",\\\"path\\\":\\\"/api/v1/shops/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"la colonne Shop__Shop_user.passwordResetToken n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"3b22084c-9190-4da4-bf1b-7ad195ef0c4b\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/shops/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.679Z\\\",\\\"path\\\":\\\"/api/v1/shops/1\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"1eecfa6a-589f-4998-a27d-7c5ead9a5027\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/categories",
+                        "expected":  "201|200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.689Z\\\",\\\"path\\\":\\\"/api/v1/categories\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"b36ba34c-ae40-4afa-9418-1ab5ad6a58f8\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/categories",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.697Z\\\",\\\"path\\\":\\\"/api/v1/categories\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"eac850f9-62e4-4919-8e1b-03f349956f58\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/categories/root",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.722Z\\\",\\\"path\\\":\\\"/api/v1/categories/root\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"551f9259-36c9-42e2-994b-d2d178da26a0\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/categories/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.730Z\\\",\\\"path\\\":\\\"/api/v1/categories/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"3cef8bf7-cae4-4143-ae81-26b69dc4700a\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/categories/1/children",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.739Z\\\",\\\"path\\\":\\\"/api/v1/categories/1/children\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"a3b8c7e1-e507-4719-ad93-717f7f31e66a\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/categories/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.748Z\\\",\\\"path\\\":\\\"/api/v1/categories/1\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"30ac476a-b1a9-4420-bc8c-2d2754db7f18\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/shop-categories",
+                        "expected":  "201|200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.758Z\\\",\\\"path\\\":\\\"/api/v1/shop-categories\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"1d1b530a-41d5-497f-92ea-d4f64f2c8358\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shop-categories/shop/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.768Z\\\",\\\"path\\\":\\\"/api/v1/shop-categories/shop/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"8c35fe1a-9a3b-48df-aa2b-6cdc0cbf8787\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shop-categories/admin/all",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.778Z\\\",\\\"path\\\":\\\"/api/v1/shop-categories/admin/all\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"b95b85a5-fabd-4ee4-87a7-be98e21b58e3\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/shop-categories/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.789Z\\\",\\\"path\\\":\\\"/api/v1/shop-categories/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"dec590dc-c397-4bb1-a71a-902b0e3ba9c8\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/shop-categories/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.798Z\\\",\\\"path\\\":\\\"/api/v1/shop-categories/1\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"19467da4-beb7-4ea0-99f8-b28f6997043b\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/products",
+                        "expected":  "201|200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.810Z\\\",\\\"path\\\":\\\"/api/v1/products\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"1c296615-6f27-48ab-9299-61a5ccc3dd78\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/products",
+                        "expected":  "200",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.826Z\\\",\\\"path\\\":\\\"/api/v1/products?search=Product\\u0026page=1\\u0026limit=10\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"la colonne product.images n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"bb239850-d02e-4083-ae3a-a04a8f13397d\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/products/shop/1",
+                        "expected":  "200|404",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.869Z\\\",\\\"path\\\":\\\"/api/v1/products/shop/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"la colonne Product.images n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"ae574ab6-15aa-4ed9-a8eb-c50f28491344\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/products/1",
+                        "expected":  "200|404",
+                        "actual":  500,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":500,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.888Z\\\",\\\"path\\\":\\\"/api/v1/products/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"la colonne Product.images n\\u0027existe pas\\\",\\\"error\\\":\\\"QueryFailedError\\\",\\\"requestId\\\":\\\"09932142-51ab-4c22-a18b-7cfed7cff202\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/products/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.927Z\\\",\\\"path\\\":\\\"/api/v1/products/1\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"37a352ec-e237-49bb-b75e-3903866c6b48\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/clients/profile",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.936Z\\\",\\\"path\\\":\\\"/api/v1/clients/profile\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"27f4fac3-95f6-4389-886d-134d3eda7628\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/clients",
+                        "expected":  "201|200|400|409",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.945Z\\\",\\\"path\\\":\\\"/api/v1/clients\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"961526cf-f4a3-41a3-a816-9fcfa214482c\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/clients",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.960Z\\\",\\\"path\\\":\\\"/api/v1/clients\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"e5d8cdf2-241a-4bdd-8118-a834f2d364dd\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/clients/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.971Z\\\",\\\"path\\\":\\\"/api/v1/clients/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"41c1f17e-d9cd-43f1-9854-51bbc2881bea\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/clients/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.980Z\\\",\\\"path\\\":\\\"/api/v1/clients/1\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"4ae71db9-55b8-4760-83a1-6b1e574ab5bb\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/addresses",
+                        "expected":  "201|200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.989Z\\\",\\\"path\\\":\\\"/api/v1/addresses\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"f633c8e7-fc96-47ec-ab0f-75141850f2da\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/addresses",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:24.997Z\\\",\\\"path\\\":\\\"/api/v1/addresses\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"b4551968-de33-4f4c-8a1f-465fd5aae905\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/addresses/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.004Z\\\",\\\"path\\\":\\\"/api/v1/addresses/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"34cf7122-d834-4ffb-95ab-f9311d9c1b7b\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/addresses/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.012Z\\\",\\\"path\\\":\\\"/api/v1/addresses/1\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"44f5e8e9-7d16-4cbc-a665-48c5fbd2afe4\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/orders",
+                        "expected":  "201|200|400",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.021Z\\\",\\\"path\\\":\\\"/api/v1/orders\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"0a9dbddc-5c54-45d7-90ef-23d02a38a22f\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.028Z\\\",\\\"path\\\":\\\"/api/v1/orders\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"70a7bc32-a165-4fad-8049-7c3f184bd2c8\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders/merchant",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.035Z\\\",\\\"path\\\":\\\"/api/v1/orders/merchant\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"5adeeda7-bf08-4ede-a451-6f1b2b8999c3\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders/admin/all",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.042Z\\\",\\\"path\\\":\\\"/api/v1/orders/admin/all\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"0f8e4561-8499-47c7-8f32-caddc17af47c\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders/admin/stats",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.049Z\\\",\\\"path\\\":\\\"/api/v1/orders/admin/stats\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"3268e736-7801-4e1c-95ff-73b94417079d\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/orders/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.057Z\\\",\\\"path\\\":\\\"/api/v1/orders/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"aa9bd934-345e-46cc-a96d-eb6efd0021e4\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/orders/1/status",
+                        "expected":  "200|400|403|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.071Z\\\",\\\"path\\\":\\\"/api/v1/orders/1/status\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"322ee5be-4a83-4eee-98b3-e08984b2c907\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/orders/1/cancel",
+                        "expected":  "200|400|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.082Z\\\",\\\"path\\\":\\\"/api/v1/orders/1/cancel\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"155dd6fd-cba1-462e-9424-63c93f4ca59d\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/order-items",
+                        "expected":  "201|200|400|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.090Z\\\",\\\"path\\\":\\\"/api/v1/order-items\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"2dd07183-eb83-4301-a032-b43325fdd22f\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/order-items/order/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.100Z\\\",\\\"path\\\":\\\"/api/v1/order-items/order/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"e9934d1d-d9fb-4bd0-9296-4bdb8e1160e7\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/order-items/admin/all",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.111Z\\\",\\\"path\\\":\\\"/api/v1/order-items/admin/all\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"7990f655-f964-4c69-921a-5ffbdcf316ce\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/order-items/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.121Z\\\",\\\"path\\\":\\\"/api/v1/order-items/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"66022a78-4cc8-4af3-af75-2beb18e16c1b\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/order-items/1",
+                        "expected":  "200|400|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.130Z\\\",\\\"path\\\":\\\"/api/v1/order-items/1\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"d1c806e4-4c3c-4ac9-88f6-3e04b1f23639\\\"}\""
+                    },
+                    {
+                        "method":  "POST",
+                        "path":  "/payments",
+                        "expected":  "201|200|400|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.142Z\\\",\\\"path\\\":\\\"/api/v1/payments\\\",\\\"method\\\":\\\"POST\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"b6792763-4f3a-416a-accc-64b2ea706fc9\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/payments/order/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.153Z\\\",\\\"path\\\":\\\"/api/v1/payments/order/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"0d08c9d3-6cee-48a6-b9ca-26ecfba87a43\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/payments/admin/all",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.166Z\\\",\\\"path\\\":\\\"/api/v1/payments/admin/all\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"d807a7ee-7a37-463f-b973-d3faebd9bda6\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/payments/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.176Z\\\",\\\"path\\\":\\\"/api/v1/payments/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"a9b2dac6-0dd2-42b6-944e-9076eeec37f0\\\"}\""
+                    },
+                    {
+                        "method":  "PATCH",
+                        "path":  "/payments/1",
+                        "expected":  "200|400|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.201Z\\\",\\\"path\\\":\\\"/api/v1/payments/1\\\",\\\"method\\\":\\\"PATCH\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"805b04ab-4da5-4d7b-95f7-0a96a35fa61c\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/commissions",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.222Z\\\",\\\"path\\\":\\\"/api/v1/commissions\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"478fbdc6-d5b2-431c-951d-9a569fe867d7\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/commissions/admin/all",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.257Z\\\",\\\"path\\\":\\\"/api/v1/commissions/admin/all\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"4c6ca383-788d-4fac-9bb5-c58954ba169a\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/commissions/admin/stats",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.268Z\\\",\\\"path\\\":\\\"/api/v1/commissions/admin/stats\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"999e8ae2-2b9c-4c36-a88a-18d40d66159c\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/commissions/1",
+                        "expected":  "200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.276Z\\\",\\\"path\\\":\\\"/api/v1/commissions/1\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"c297efc2-3c30-41cb-8d71-f25450268961\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/test/public",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.287Z\\\",\\\"path\\\":\\\"/api/v1/test/public\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"1ba94a61-9fba-418a-ab68-bf1f13163188\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/test/client",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.299Z\\\",\\\"path\\\":\\\"/api/v1/test/client\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"7d02e3c1-6cb4-4db4-8021-b01d1ee24489\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/test/merchant",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.310Z\\\",\\\"path\\\":\\\"/api/v1/test/merchant\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"1452074a-5391-4cc4-bea0-e98a920d1986\\\"}\""
+                    },
+                    {
+                        "method":  "GET",
+                        "path":  "/test/admin",
+                        "expected":  "200",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.322Z\\\",\\\"path\\\":\\\"/api/v1/test/admin\\\",\\\"method\\\":\\\"GET\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"4e8012f2-67a9-4fd0-bc07-802fd56cddfc\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/order-items/1",
+                        "expected":  "200|204|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.331Z\\\",\\\"path\\\":\\\"/api/v1/order-items/1\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"bcf255a2-a2b1-48a3-bd29-81418d8f55d6\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/payments/1",
+                        "expected":  "200|204|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.340Z\\\",\\\"path\\\":\\\"/api/v1/payments/1\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"03c93aea-2b33-4b8f-ad12-a41c899be4ec\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/orders/1",
+                        "expected":  "204|200|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.350Z\\\",\\\"path\\\":\\\"/api/v1/orders/1\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"f64b3988-d50d-4192-9d10-87413efef192\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/addresses/1",
+                        "expected":  "200|204|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.360Z\\\",\\\"path\\\":\\\"/api/v1/addresses/1\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"be296924-7788-4873-9771-a59cf4590c78\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/clients/1",
+                        "expected":  "200|204|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.370Z\\\",\\\"path\\\":\\\"/api/v1/clients/1\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"9135a3e1-4fd2-4251-a8c7-4d68f10e2270\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/shop-categories/1",
+                        "expected":  "200|204|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.378Z\\\",\\\"path\\\":\\\"/api/v1/shop-categories/1\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"a9e4dba2-c835-4eb8-bd93-c976c567ae41\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/products/1",
+                        "expected":  "200|204|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.386Z\\\",\\\"path\\\":\\\"/api/v1/products/1\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"e88b8b34-1595-4bfa-8012-08672e281986\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/categories/1",
+                        "expected":  "200|204|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.393Z\\\",\\\"path\\\":\\\"/api/v1/categories/1\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"e620471d-4147-4e9d-9380-1a297ea994de\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/shops/1",
+                        "expected":  "200|204|404",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.402Z\\\",\\\"path\\\":\\\"/api/v1/shops/1\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"6a8f5a8e-2602-4cd1-8eea-9d2ea1df1306\\\"}\""
+                    },
+                    {
+                        "method":  "DELETE",
+                        "path":  "/users/profile",
+                        "expected":  "200|204",
+                        "actual":  401,
+                        "pass":  false,
+                        "context":  "",
+                        "error":  "\"{\\\"statusCode\\\":401,\\\"timestamp\\\":\\\"2026-04-12T08:38:25.408Z\\\",\\\"path\\\":\\\"/api/v1/users/profile\\\",\\\"method\\\":\\\"DELETE\\\",\\\"message\\\":\\\"Unauthorized\\\",\\\"error\\\":\\\"UnauthorizedException\\\",\\\"requestId\\\":\\\"d81533aa-9e28-4493-8923-241dc178265c\\\"}\""
+                    }
+                ]
+}

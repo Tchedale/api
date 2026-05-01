@@ -1,0 +1,1 @@
+SELECT id, "firstName", "lastName", user_id FROM clients ORDER BY id DESC LIMIT 5;
