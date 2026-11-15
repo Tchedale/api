@@ -1,0 +1,25 @@
+# Base PostgreSQL de développement pour Tchedale
+# Exposée sur le port 5433 de l'hôte (5432 est souvent déjà utilisé par un autre Postgres)
+#   docker compose up -d      -> démarre la base
+#   yarn migration:run        -> crée le schéma
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: tchedale_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASS:-admin}
+      POSTGRES_DB: ${DB_NAME:-tchedale}
+    ports:
+      - "${DB_PORT:-5433}:5432"
+    volumes:
+      - tchedale_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-postgres} -d ${DB_NAME:-tchedale}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  tchedale_pgdata:

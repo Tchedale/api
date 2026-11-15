@@ -1,0 +1,7 @@
+Voici un compte de test par type d'utilisateur. Les trois se connectent bien avec le bon rôle (vérifié contre l'API) :
+
+Rôle	Email	Mot de passe	Espace
+Administrateur	admin@tchedale.test	Tchedale2026!	/admin
+Vendeur	vendeur@tchedale.test	Tchedale2026!	/vendor
+Client	client@tchedale.test	Tchedale2026!	/account
+Connexion sur http://localhost:3000/auth/signin ; après connexion, chaque compte arrive directement dans son espace.

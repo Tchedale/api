@@ -1,4 +1,5 @@
 import 'reflect-metadata';
+import 'dotenv/config';
 import { DataSource } from 'typeorm';
 import { User } from '../users/entities/user.entity';
 import { Client } from '../clients/entities/client.entity';
@@ -17,7 +18,7 @@ export const AppDataSource = new DataSource({
   host: process.env.DB_HOST || 'localhost',
   port: Number(process.env.DB_PORT) || 5432,
   username: process.env.DB_USER || 'postgres',
-  password: process.env.DB_PASSWORD || 'admin',
+  password: process.env.DB_PASS || process.env.DB_PASSWORD || 'admin',
   database: process.env.DB_NAME || 'tchedale',
 
   entities: [
@@ -37,5 +38,5 @@ export const AppDataSource = new DataSource({
 
   migrations: ['src/database/migrations/*.ts'],
   synchronize: false,
-  logging: true,
+  logging: process.env.DB_LOGGING === 'true',
 });
